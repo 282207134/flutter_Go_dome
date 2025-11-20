@@ -1,0 +1,101 @@
+# 编译输出
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 测试输出
+*.test
+coverage.out
+coverage.html
+
+# 依赖目录
+vendor/
+
+# Go工作区文件
+go.work
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+
+# 配置文件（包含敏感信息）
+config.local.yaml
+.env
+.env.local
+.env.*.local
+
+# 上传文件目录
+uploads/
+static/uploads/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 缓存文件
+.cache/
+*.cache
+
+# 证书文件
+*.pem
+*.key
+*.crt
+
+# 备份文件
+*.bak
+*.backup
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+
+# 文档生成文件
+docs/docs.go
+docs/swagger.json
+docs/swagger.yaml
+
+# 性能分析文件
+*.prof
+*.pprof
+
+# Air热重载工具
+.air.toml
+tmp/
+
+# Docker相关
+.dockerignore
+
+# Kubernetes相关
+*.kubeconfig
+
+# 本地开发文件
+.local/
+local/

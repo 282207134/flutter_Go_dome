@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            color: white;
+        }
+        
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .feature-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            border-color: #667eea;
+        }
+        
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+        
+        .feature-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .feature-description {
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        .api-section {
+            margin-top: 40px;
+        }
+        
+        .api-title {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .api-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .api-link {
+            background: #667eea;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: background 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .api-link:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            opacity: 0.8;
+        }
+        
+        .demo-section {
+            margin-top: 30px;
+            padding: 20px;
+            background: #e8f4fd;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .demo-title {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .demo-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .demo-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .demo-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .demo-list a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .demo-list a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .api-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🚀 Gin框架学习项目</h1>
+            <p>{{.message}}</p>
+        </header>
+        
+        <main class="content">
+            <section class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🛣️</div>
+                    <div class="feature-title">路由管理</div>
+                    <div class="feature-description">
+                        强大的路由系统，支持参数获取、路由分组、中间件等功能
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <div class="feature-title">中间件支持</div>
+                    <div class="feature-description">
+                        丰富的中间件生态，包括认证、日志、CORS、限流等
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <div class="feature-title">JSON解析</div>
+                    <div class="feature-description">
+                        高效的JSON数据解析和绑定，支持数据验证
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <div class="feature-title">模板渲染</div>
+                    <div class="feature-description">
+                        支持HTML模板渲染，动态生成网页内容
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📁</div>
+                    <div class="feature-title">文件上传</div>
+                    <div class="feature-description">
+                        支持单文件和多文件上传，文件处理简单高效
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <div class="feature-title">认证授权</div>
+                    <div class="feature-description">
+                        JWT认证机制，支持角色权限控制
+                    </div>
+                </div>
+            </section>
+            
+            <section class="demo-section">
+                <h3 class="demo-title">📚 学习示例</h3>
+                <ul class="demo-list">
+                    <li><a href="/demo/params/zhangsan">路径参数示例 - /demo/params/zhangsan</a></li>
+                    <li><a href="/demo/query?name=张三&age=25&city=北京">查询参数示例 - /demo/query?name=张三&age=25&city=北京</a></li>
+                    <li><a href="/demo/header">请求头示例 - /demo/header</a></li>
+                    <li><a href="/demo/cookie">Cookie示例 - /demo/cookie</a></li>
+                    <li><a href="/demo/response?type=json">响应类型示例 - /demo/response?type=json</a></li>
+                    <li><a href="/demo/template">模板渲染示例 - /demo/template</a></li>
+                    <li><a href="/demo/error?type=404">错误处理示例 - /demo/error?type=404</a></li>
+                </ul>
+            </section>
+            
+            <section class="api-section">
+                <h2 class="api-title">🔗 API接口</h2>
+                <div class="api-links">
+                    <a href="/api/v1/hello" class="api-link">Hello World</a>
+                    <a href="/api/v1/ping" class="api-link">健康检查</a>
+                    <a href="/api/v1/users" class="api-link">用户列表</a>
+                    <a href="/swagger/index.html" class="api-link">API文档</a>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="footer">
+            <p>© 2024 Gin框架学习项目 | 使用Gin框架构建</p>
+        </footer>
+    </div>
+    
+    <script>
+        // 添加一些交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 为feature卡片添加点击效果
+            const cards = document.querySelectorAll('.feature-card');
+            cards.forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                });
+            });
+            
+            // 为API链接添加加载效果
+            const apiLinks = document.querySelectorAll('.api-link');
+            apiLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (this.getAttribute('href').startsWith('/')) {
+                        e.preventDefault();
+                        window.open(this.getAttribute('href'), '_blank');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
