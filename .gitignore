@@ -1,0 +1,156 @@
+# Go 相关
+backend/app.db
+backend/app.db-shm
+backend/app.db-wal
+backend/*.exe
+backend/*.dll
+backend/dist/
+backend/bin/
+
+# Go modules
+backend/go.sum
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - Sublime
+*.sublime-workspace
+
+# IDE - Visual Studio
+.vs/
+.vscode/
+
+# OS 相关
+.DS_Store
+Thumbs.db
+.env.local
+.env.*.local
+
+# Flutter/Dart 相关
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/pubspec.lock
+frontend/.pub-cache/
+frontend/.pub/
+frontend/coverage/
+frontend/.vm_service_port
+
+# Flutter 平台特定的文件
+frontend/ios/.symlinks/
+frontend/ios/Flutter/Flutter.podspec
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/Flutter/ephemeral/
+frontend/ios/Pods/
+frontend/ios/Podfile.lock
+
+frontend/android/.gradle/
+frontend/android/captures/
+frontend/android/gradlew.bat
+frontend/android/gradlew
+frontend/android/gradle/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/key.properties
+
+frontend/web/flutter_service_worker.js
+
+# 生成的代码
+frontend/lib/generated/
+
+# 本地环境文件
+.env
+.env.local
+.env.*.local
+
+# 系统文件
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 编译产物
+dist/
+build/
+out/
+
+# 文本编辑器备份
+*~
+*.bak
+*.swp
+*.swo
+
+# 调试文件
+*.dSYM/
+*.su
+*.gch
+*.o
+*.a
+*.so
+
+# 运行时文件
+*.pid
+*.seed
+*.seed.*
+*.pid.lock
+
+# NPM（如果使用）
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python（如果使用）
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Docker（如果使用）
+.docker/
+docker-compose.override.yml
+
+# 数据库备份
+*.db-backup
+*.sql
+
+# 日志文件
+logs/
+*.log
+
+# 密钥和证书
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# IDE 特定的缓存
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# 其他
+*.seed
+*.pid.lock
+.prettierignore
