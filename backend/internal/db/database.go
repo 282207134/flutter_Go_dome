@@ -5,7 +5,7 @@ import (
 
 	"github.com/example/flutter-go-hybrid/internal/config"
 	"github.com/example/flutter-go-hybrid/internal/models"
-	"gorm.io/driver/sqlite"
+	"github.com/glebarez/sqlite"
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"
 )

@@ -42,8 +42,3 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
-  # 字体
-  fonts:
-    - family: CustomIcons
-      fonts:
-        - asset: assets/fonts/CustomIcons.ttf

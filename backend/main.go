@@ -3,7 +3,6 @@ package main
 import (
 	"fmt"
 	"log"
-	"os"
 
 	"github.com/example/flutter-go-hybrid/internal/config"
 	"github.com/example/flutter-go-hybrid/internal/db"

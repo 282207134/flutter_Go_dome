@@ -95,7 +95,7 @@ func (s *Server) setupRoutes() {
 		// 获取帖子列表（分页）
 		postGroup.GET("", handlers.NewPostHandler(s.db, s.logger).ListPosts)
 		// 获取帖子详情
-		postGroup.GET("/:id", handlers.NewPostHandler(s.db, s.logger).GetPost)
+		postGroup.GET("/:postId", handlers.NewPostHandler(s.db, s.logger).GetPost)
 	}
 
 	// 需要认证的帖子操作
@@ -105,9 +105,9 @@ func (s *Server) setupRoutes() {
 		// 创建新帖子
 		postAuthGroup.POST("", handlers.NewPostHandler(s.db, s.logger).CreatePost)
 		// 更新帖子
-		postAuthGroup.PUT("/:id", handlers.NewPostHandler(s.db, s.logger).UpdatePost)
+		postAuthGroup.PUT("/:postId", handlers.NewPostHandler(s.db, s.logger).UpdatePost)
 		// 删除帖子
-		postAuthGroup.DELETE("/:id", handlers.NewPostHandler(s.db, s.logger).DeletePost)
+		postAuthGroup.DELETE("/:postId", handlers.NewPostHandler(s.db, s.logger).DeletePost)
 	}
 
 	// 评论相关路由
