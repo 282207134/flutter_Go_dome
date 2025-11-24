@@ -6,14 +6,15 @@
 
 ### 后端开发环境
 - Go 1.21 或更高版本
-- SQLite（通常内置）
 - Git
+- （可选）GCC/Clang（项目已使用纯 Go 的 `github.com/glebarez/sqlite` 驱动，即使没有 CGO 也能运行）
 
 ### 前端开发环境
 - Flutter 3.x
 - Dart SDK（包含在 Flutter 中）
 - Android Studio 或 VS Code（推荐）
 - 手机模拟器或真机设备
+- （可选）Chrome/Edge 浏览器用于 Flutter Web 调试
 
 ## 项目初始化
 
@@ -49,6 +50,11 @@ go mod download
 ```bash
 # 进入前端目录
 cd frontend
+
+# 如需 Web 端调试，首次运行前启用 Web 支持
+flutter config --enable-web
+# 如果是旧版本或刚拉取的仓库，可执行一次以下命令生成 web 目录
+flutter create . --platforms web
 
 # 获取 Flutter 依赖
 flutter pub get
@@ -99,6 +105,9 @@ flutter run
 
 # 或者在特定设备上运行
 flutter run -d <device_id>
+
+# 在 Chrome 上运行 Flutter Web（首次运行可能看到 --no-sandbox 提示，可忽略）
+flutter run -d chrome
 
 # 查看可用设备
 flutter devices
@@ -289,6 +298,10 @@ kill -9 <PID>
 
 3. 网络连接是否正常：
    - 确保手机和电脑在同一网络
+
+### Q: Chrome 顶部提示“不受支持的命令行标记：--no-sandbox”
+
+**A**: 这是 Flutter 在调试模式下启动 Chrome 时自动附带的命令行参数，只影响调试浏览器的安全提示，不影响应用功能。可以放心继续使用，或改用 `flutter run -d edge` 等其它浏览器。
 
 ### Q: 数据库错误或数据丢失
 

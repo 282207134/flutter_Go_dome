@@ -31,6 +31,7 @@
 - ✅ 中间件支持（CORS、日志、认证）
 - ✅ 完整的错误处理
 - ✅ 结构化日志（Zap）
+- ✅ 纯 Go SQLite 驱动（`glebarez/sqlite`），无需 CGO 环境
 - ✅ 所有代码都有中文注释
 
 #### 2. Flutter 前端项目（完整的移动应用）
@@ -52,6 +53,7 @@
   - `home_screen.dart` - 首页（帖子列表）
   - `profile_screen.dart` - 用户档案页面
 - `frontend/lib/src/theme/app_theme.dart` - 亮色/暗色主题配置
+- `frontend/web/` - Flutter Web 入口（`index.html`、`manifest.json` 等）
 
 **主要特性**:
 - ✅ 用户注册和登录
@@ -64,6 +66,7 @@
 - ✅ HTTP 客户端配置（Dio）
 - ✅ 路由导航（GoRouter）
 - ✅ 错误处理和用户提示
+- ✅ Web 端调试与运行支持（Chrome）
 - ✅ 所有代码都有中文注释
 
 #### 3. 详细的中文文档
